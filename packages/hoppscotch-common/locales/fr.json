@@ -71,7 +71,8 @@
     "verify": "Vérifier",
     "enable": "Activer",
     "disable": "Désactiver",
-    "assign": "Assigner"
+    "assign": "Assigner",
+    "sort": "Sort"
   },
   "activity_logs": {
     "ACTIVITY_LOG_DELETE": "Le journal des activités a bien été supprimé",
@@ -345,7 +346,8 @@
     "select": "Sélectionner une collection",
     "select_location": "Sélectionner l'emplacement",
     "details": "Détails",
-    "duplicated": "Collection dupliquée"
+    "duplicated": "Collection dupliquée",
+    "sorted": "Collection sorted"
   },
   "confirm": {
     "close_unsaved_tab": "Voulez-vous vraiment fermer cet onglet ?",
@@ -436,7 +438,8 @@
     "teams": "Vous n'appartenez à aucun espace de travail",
     "tests": "Aucun test pour cette requête",
     "access_tokens": "Les jetons d'authentification sont vides",
-    "response": "Aucune réponse reçue"
+    "response": "Aucune réponse reçue",
+    "collection_variables": "Collection variables are empty"
   },
   "environment": {
     "heading": "Environnement",
@@ -603,7 +606,8 @@
     "name_length_insufficient": "Le nom du dossier doit avoir au moins 3 caractères",
     "new": "Nouveau dossier",
     "run": "Exécuter le dossier",
-    "renamed": "Dossier renommé"
+    "renamed": "Dossier renommé",
+    "sorted": "Folder sorted"
   },
   "graphql": {
     "arguments": "Arguments",

@@ -70,7 +70,9 @@
     "yes": "Ja",
     "enable": "Aktivieren",
     "disable": "Deaktivieren",
-    "assign": "Zuweisen"
+    "assign": "Zuweisen",
+    "clear_unpinned": "Clear Unpinned",
+    "sort": "Sort"
   },
   "activity_logs": {
     "ACTIVITY_LOG_DELETE": "Aktivitätsprotokoll gelöscht",
@@ -115,7 +117,8 @@
     "key": "Schlüssel",
     "pfx_or_pkcs": "PFX/PKCS12",
     "pfx_or_pkcs_file": "PFX/PKCS12-Datei",
-    "add_pfx_or_pkcs_file": "PFX/PKCS12-Datei hinzufügen"
+    "add_pfx_or_pkcs_file": "PFX/PKCS12-Datei hinzufügen",
+    "ca_certs": "CA Certificates"
   },
   "app": {
     "additional_links": {
@@ -236,7 +239,15 @@
       "label_password": "Passwort",
       "label_username": "Benutzername",
       "label_auth_code": "Autorisierungscode",
-      "label_client_credentials": "Client-Anmeldeinformationen"
+      "label_client_credentials": "Client-Anmeldeinformationen",
+      "label_send_as": "Client Authentication",
+      "label_send_in_body": "Send Credentials in Body",
+      "label_send_as_basic_auth": "Send Credentials as Basic Auth",
+      "enter_value": "Enter value",
+      "auth_request": "Auth Request",
+      "token_request": "Token Request",
+      "refresh_request": "Refresh Request",
+      "send_in": "Send In"
     },
     "pass_key_by": "Übertragungsart",
     "pass_by_query_params_label": "Abfrageparameter",
@@ -254,6 +265,63 @@
       "service_token": "Dienst-Token",
       "advance_config": "Erweiterte Konfiguration",
       "advance_config_description": "Hoppscotch weist automatisch Standardwerte für bestimmte Felder zu, wenn kein expliziter Wert angegeben wird."
+    },
+    "access_token": "Access Token",
+    "client_token": "Client Token",
+    "client_secret": "Client Secret",
+    "timestamp": "Timestamp",
+    "host": "Host",
+    "advance_config": "Advanced Configuration",
+    "advance_config_description": "Hoppscotch automatically assigns default values to certain fields if no explicit value is provided",
+    "algorithm": "Algorithm",
+    "payload": "Payload",
+    "secret": "Secret",
+    "digest": {
+      "realm": "Realm",
+      "nonce": "Nonce",
+      "algorithm": "Algorithm",
+      "qop": "qop",
+      "nonce_count": "Nonce Count",
+      "client_nonce": "Client Nonce",
+      "opaque": "Opaque",
+      "disable_retry": "Disable Retrying Request"
+    },
+    "akamai": {
+      "headers_to_sign": "Headers to Sign",
+      "max_body_size": "Max Body Size"
+    },
+    "hawk": {
+      "id": "HAWK Auth ID",
+      "key": "HAWK Auth Key",
+      "ext": "ext",
+      "app": "app",
+      "dlg": "dlg",
+      "include": "Include Payload Hash"
+    },
+    "jwt": {
+      "params_name": "Params Name",
+      "param_name": "Parameter Name",
+      "header_prefix": "Header Prefix",
+      "placeholder_request_header": "Request header prefix",
+      "placeholder_request_param": "Request params name",
+      "secret_base64_encoded": "Secret Base64 Encoded",
+      "headers": "JWT Headers",
+      "private_key": "Private Key",
+      "placeholder_headers": "JWT Headers"
+    },
+    "ntlm": {
+      "domain": "Domain",
+      "workstation": "Workstation",
+      "disable_retrying_request": "Disable Retrying Request"
+    },
+    "asap": {
+      "issuer": "Issuer",
+      "audience": "Audience",
+      "expires_in": "Expires In",
+      "key_id": "Key ID",
+      "optional_config": "Optional Configuration",
+      "subject": "Subject",
+      "additional_claims": "Additional Claims"
     }
   },
   "collection": {
@@ -279,7 +347,10 @@
     "select": "Wähle eine Sammlung",
     "select_location": "Ort auswählen",
     "details": "Details",
-    "duplicated": "Sammlung dupliziert"
+    "duplicated": "Sammlung dupliziert",
+    "title": "Collection",
+    "run": "Run Collection",
+    "sorted": "Collection sorted"
   },
   "confirm": {
     "close_unsaved_tab": "Bist du sicher, dass du dieses Tab schließen möchtest?",
@@ -298,7 +369,8 @@
     "request_change": "Möchtest Du diese Anfrage verwerfen? Ungespeicherte Änderungen gehen verloren.",
     "save_unsaved_tab": "Möchtest du die Änderungen aus diesem Tab speichern?",
     "sync": "Möchtest Du diesen Arbeitsbereich wirklich synchronisieren?",
-    "delete_access_token": "Are you sure you want to delete the access token {tokenLabel}?"
+    "delete_access_token": "Are you sure you want to delete the access token {tokenLabel}?",
+    "delete_all_activity_logs": "Are you sure you want to delete all activity logs?"
   },
   "context_menu": {
     "add_parameters": "Zu Parametern hinzufügen",
@@ -331,7 +403,9 @@
     "description": "Beschreibung {count}",
     "protocol": "Protokoll {count}",
     "value": "Wert {count}",
-    "variable": "Variable {count}"
+    "variable": "Variable {count}",
+    "currentValue": "Current value {count}",
+    "initialValue": "Initial value {count}"
   },
   "documentation": {
     "generate": "Dokumentation erstellen",
@@ -364,7 +438,11 @@
     "teams": "Keine Teams",
     "tests": "Es gibt keine Tests für diese Anfrage",
     "access_tokens": "Zugriffs-Token sind leer",
-    "response": "Keine Antwort erhalten"
+    "response": "Keine Antwort erhalten",
+    "activity_logs": "No activity logs found",
+    "empty_schema": "No schema found",
+    "collection_variables": "Collection variables are empty",
+    "search_environment": "No matching environment found for"
   },
   "environment": {
     "add_to_global": "Zur Globalen Umgebung hinzufügen",
@@ -404,7 +482,14 @@
     "variables": "Variables",
     "variable_list": "Variablenliste",
     "properties": "Umgebungsparameter",
-    "details": "Details"
+    "details": "Details",
+    "heading": "Environment",
+    "current_value": "Current value",
+    "initial_value": "Initial value",
+    "replace_all_current_with_initial": "Replace all current with initial",
+    "replace_all_initial_with_current": "Replace all initial with current",
+    "replace_current_with_initial": "Replace with initial",
+    "replace_initial_with_current": "Replace with current"
   },
   "error": {
     "authproviders_load_error": "Auth-Provider können nicht geladen werden",
@@ -444,7 +529,55 @@
     "reading_files": "Fehler beim Lesen einer oder mehrerer Dateien.",
     "fetching_access_tokens_list": "Beim Abrufen der Liste der Tokens ist etwas schiefgegangen.",
     "generate_access_token": "Beim Generieren des Zugriffstokens ist etwas schiefgegangen.",
-    "delete_access_token": "Beim Löschen des Zugriffstokens ist etwas schiefgegangen."
+    "delete_access_token": "Beim Löschen des Zugriffstokens ist etwas schiefgegangen.",
+    "network": {
+      "heading": "Network Error",
+      "description": "Network connection failed. {message}: {cause}"
+    },
+    "timeout": {
+      "heading": "Timeout Error",
+      "description": "Request timed out during {phase}. {message}"
+    },
+    "certificate": {
+      "heading": "Certificate Error",
+      "description": "Invalid certificate. {message}: {cause}"
+    },
+    "auth": {
+      "heading": "Authentication Error",
+      "description": "Access denied. {message}: {cause}"
+    },
+    "proxy": {
+      "heading": "Proxy Error",
+      "description": "Proxy connection failed. {message}: {cause}"
+    },
+    "parse": {
+      "heading": "Parse Error",
+      "description": "Failed to parse response. {message}: {cause}"
+    },
+    "version": {
+      "heading": "Version Error",
+      "description": "Incompatible versions. {message}: {cause}"
+    },
+    "abort": {
+      "heading": "Request Aborted",
+      "description": "Operation cancelled. {message}: {cause}"
+    },
+    "unknown": {
+      "heading": "Unknown Error",
+      "description": "An unknown error occurred.",
+      "cause": "Unknown cause"
+    },
+    "extension": {
+      "heading": "Extension error",
+      "description": "Failed running request on extension"
+    },
+    "delete_activity_log": "Failed to delete activity log",
+    "delete_all_activity_logs": "Failed to delete all activity logs",
+    "email_already_exists": "This email already exists with a different account. Please set a different email address.",
+    "fetch_activity_logs": "Failed to fetch activity logs",
+    "invalid_file_type": "Invalid file type for `{filename}`.",
+    "subscription_error": "Failed to subscribe to the topic: {error}",
+    "extension_not_found": "Extension not found"
   },
   "export": {
     "as_json": "Als JSON exportieren",
@@ -475,7 +608,9 @@
     "invalid_name": "Bitte gib einen Namen für den Ordner an",
     "name_length_insufficient": "Ordnername sollte mindestens 3 Zeichen lang sein",
     "new": "Neuer Ordner",
-    "renamed": "Ordner umbenannt"
+    "renamed": "Ordner umbenannt",
+    "run": "Run Folder",
+    "sorted": "Folder sorted"
   },
   "graphql": {
     "connection_switch_confirm": "Möchtest du dich mit dem letzten GraphQL-Endpunkt verbinden?",
@@ -485,7 +620,15 @@
     "schema": "Schema",
     "subscriptions": "Abonnements",
     "switch_connection": "Verbindung wechseln",
-    "url_placeholder": "Gib eine GraphQL-Endpunkt-URL ein"
+    "url_placeholder": "Gib eine GraphQL-Endpunkt-URL ein",
+    "arguments": "Arguments",
+    "connection_error_http": "Failed to fetch GraphQL Schema due to network error.",
+    "deprecated": "Deprecated",
+    "fields": "Fields",
+    "mutation": "Mutation",
+    "show_depricated_values": "Show deprecated values",
+    "subscription": "Subscription",
+    "query": "Query"
   },
   "graphql_collections": {
     "title": "GraphQL Sammlungen"
@@ -517,7 +660,8 @@
     "collection": "Sammlungsbereich einklappen",
     "more": "Mehr ausblenden",
     "preview": "Vorschau ausblenden",
-    "sidebar": "Seitenleiste ausblenden"
+    "sidebar": "Seitenleiste ausblenden",
+    "password": "Hide Password"
   },
   "import": {
     "collections": "Sammlungen importieren",
@@ -558,7 +702,26 @@
     "title": "Importieren",
     "file_size_limit_exceeded_warning_multiple_files": "Die gewählten Dateien überschreiten das Limit von 10 MB. Nur die ersten {files} ausgewählten Dateien werden importiert.",
     "file_size_limit_exceeded_warning_single_file": "Die aktuell gewählte Datei überschreitet das empfohlene Limit von 10 MB. Bitte wählen Sie eine andere Datei.",
-    "success": "Erfolgreich importiert"
+    "success": "Erfolgreich importiert",
+    "from_gist_import_summary": "All hoppscotch features are imported.",
+    "from_hoppscotch_importer_summary": "All hoppscotch features are imported.",
+    "from_insomnia_import_summary": "Collections and Requests will be imported.",
+    "from_openapi_import_summary": "Collections ( will be created from tags ), Requests and response examples will be imported.",
+    "from_postman_import_summary": "Collections, Requests and response examples will be imported.",
+    "from_har_import_summary": "Requests will be imported to a default collection.",
+    "import_summary_collections_title": "Collections",
+    "import_summary_requests_title": "Requests",
+    "import_summary_responses_title": "Responses",
+    "import_summary_pre_request_scripts_title": "Pre-request scripts",
+    "import_summary_post_request_scripts_title": "Post request scripts",
+    "import_summary_not_supported_by_hoppscotch_import": "We do not support importing {featureLabel} from this source right now.",
+    "cors_error_modal": {
+      "title": "CORS Error Detected",
+      "description": "The import failed due to CORS (Cross-Origin Resource Sharing) restrictions imposed by the server.",
+      "explanation": "This is a security feature that prevents web pages from making requests to different domains. You can retry using our proxy service to bypass this restriction.",
+      "url_label": "Attempted URL",
+      "retry_with_proxy": "Retry with Proxy"
+    }
   },
   "inspections": {
     "description": "Mögliche Fehler überprüfen",
@@ -583,7 +746,15 @@
       "extension_not_installed": "Erweiterung nicht installiert.",
       "extension_unknown_origin": "Stelle sicher, dass du die Quelle für den API-Endpunkt zur Liste in der Hoppscotch Browsererweiterungen hinzugefügt hast.",
       "extention_enable_action": "Browsererweiterung aktivieren",
-      "extention_not_enabled": "Browsererweiterungen nicht aktiviert."
+      "extention_not_enabled": "Browsererweiterungen nicht aktiviert.",
+      "localaccess_unsupported": "Current interceptor does not support local access, please consider using Agent, Extension interceptors or the Desktop App"
+    },
+    "auth": {
+      "digest": "Agent interceptor on the web app or Native interceptor on the Desktop app are recommended when using Digest Authorization.",
+      "hawk": "Agent interceptor on the web app or Native interceptor on the Desktop app are recommended when using Hawk Authorization."
+    },
+    "body": {
+      "binary": "Sending binary data via the current interceptor is not supported yet."
     }
   },
   "layout": {
@@ -640,7 +811,10 @@
     "profile": "Profil",
     "realtime": "Echtzeit",
     "rest": "REST",
-    "settings": "Einstellungen"
+    "settings": "Einstellungen",
+    "admin_dashboard": "Dashboard",
+    "goto_app": "Goto App",
+    "authentication": "Authentication"
   },
   "preRequest": {
     "javascript_code": "JavaScript-Code",
@@ -661,7 +835,8 @@
     "roles_description": "Rollen werden verwendet um Zugriff auf geteilte Sammlungen zu kontrollieren.",
     "updated": "Profil aktualisiert",
     "viewer": "Gast",
-    "viewer_description": "Gäste können Anfragen sehen und ausführen."
+    "viewer_description": "Gäste können Anfragen sehen und ausführen.",
+    "verified_email_sent": "A verification email has been sent to your email address. Please refresh the page after verifying your email address. You will receive an email if this email is not associated with any other account."
   },
   "remove": {
     "star": "Stern entfernen"
@@ -676,7 +851,8 @@
     "content_type_titles": {
       "others": "Others",
       "structured": "Structured",
-      "text": "Text"
+      "text": "Text",
+      "binary": "Binary"
     },
     "different_collection": "Anfragen aus verschiedenen Sammlungen können nicht neu geordnet werden",
     "duplicated": "Anfrage dupliziert",
@@ -720,7 +896,9 @@
     "url_placeholder": "Gib eine URL ein oder füge einen cURL-Befehl ein",
     "variables": "Variablen",
     "view_my_links": "Meine Links anzeigen",
-    "copy_link": "Link kopieren"
+    "copy_link": "Link kopieren",
+    "show_content_type": "Show Content Type",
+    "generate_name_error": "Failed to generate request name."
   },
   "response": {
     "audio": "Audio",
@@ -747,7 +925,9 @@
     "generate_data_schema": "Daten-Schema generieren",
     "data_schema": "Daten-Schema",
     "saved": "Antwort gespeichert",
-    "invalid_name": "Bitte geben Sie einen Namen für die Antwort an"
+    "invalid_name": "Bitte geben Sie einen Namen für die Antwort an",
+    "request_headers": "Request Headers",
+    "same_name_inspector_warning": "Response name already exists for this request, if saved it will overwrite the existing response"
   },
   "settings": {
     "accent_color": "Akzentfarbe",
@@ -802,7 +982,63 @@
     "use_experimental_url_bar": "Experimentelle URL-Leiste mit Hervorhebung der Umgebung verwenden",
     "user": "Nutzer",
     "verified_email": "Bestätigte E-Mail-Adresse",
-    "verify_email": "E-Mail-Adresse bestätigen"
+    "verify_email": "E-Mail-Adresse bestätigen",
+    "agent_not_running": "Hoppscotch Agent not detected. Please check if the Agent is running.",
+    "agent_not_running_short": "Check Agent's status.",
+    "agent_running": "Hoppscotch Agent is live.",
+    "agent_running_short": "Hoppscotch Agent is live.",
+    "agent_discard_registration": "Discard Agent Registration",
+    "agent_registered": "Agent Registered",
+    "agent_registration_successful": "Agent Registered Successfully",
+    "agent_registration_fetch_failed": "Couldn't fetch Agent registration information. Please re-register the Agent.",
+    "agent_registration_already_in_progress": "Agent registration is already in progress. Please complete or cancel the current registration and try again.",
+    "auto_encode_mode": "Auto",
+    "auto_encode_mode_tooltip": "Encode the parameters in the request only if some special characters are present",
+    "disable_encode_mode_tooltip": "Never encode the parameters in the request",
+    "enable_encode_mode_tooltip": "Always encode the parameters in the request",
+    "enter_otp": "Enter Agent's code",
+    "general": "General",
+    "general_description": " General settings used in the application",
+    "kernel_interceptor": "Interceptor",
+    "kernel_interceptor_description": "Middleware between application and APIs.",
+    "query_parameters_encoding": "Query Parameters Encoding",
+    "query_parameters_encoding_description": "Configure encoding for query parameters in requests",
+    "register_agent": "Register Agent",
+    "ai_request_naming_style": "Request Naming Style",
+    "ai_request_naming_style_descriptive_with_spaces": "Descriptive With Spaces",
+    "ai_request_naming_style_camel_case": "Camel Case ( camelCase )",
+    "ai_request_naming_style_snake_case": "Snake Case ( snake_case )",
+    "ai_request_naming_style_pascal_case": "Pascal Case ( PascalCase )",
+    "ai_request_naming_style_custom": "Custom",
+    "ai_request_naming_style_custom_placeholder": "Enter your custom naming style template...",
+    "experimental_scripting_sandbox": "Experimental scripting sandbox",
+    "history_disabled": "History is disabled. Contact your organization admin to enable history",
+    "validate_certificates": "Validate SSL/TLS Certificates",
+    "verify_host": "Verify Host",
+    "verify_peer": "Verify Peer",
+    "client_certificates": "Client Certificates",
+    "certificate_settings": "Certificate Settings",
+    "certificate": "Certificate",
+    "key": "Private Key",
+    "pfx_or_p12": "PFX/PKCS#12",
+    "password": "Password",
+    "select_file": "Select File",
+    "domain": "Domain",
+    "add_certificate": "Add Certificate",
+    "add_cert_file": "Add Certificate File",
+    "add_key_file": "Add Key File",
+    "add_pfx_file": "Add PFX File",
+    "global_defaults": "Global Defaults",
+    "add_domain_override": "Add Domain Override",
+    "domain_override": "Domain Override",
+    "manage_domains_overrides": "Manage Domains Overrides",
+    "add_domain": "Add Domain",
+    "remove_domain": "Remove Domain",
+    "ca_certificate": "CA Certificate",
+    "ca_certificates": "CA Certificates",
+    "ca_certificates_support": "Hoppscotch supports .crt, .cer or .pem files containing one or more certificates.",
+    "proxy_capabilities": "Hoppscotch Agent and Desktop App supports HTTP/HTTPS/SOCKS proxies with NTLM and Basic Auth support.",
+    "proxy_auth": "You can also include username and password in the URL."
   },
   "shared_requests": {
     "button": "Schaltfläche",
@@ -828,7 +1064,25 @@
       "light": "Hell",
       "system": "System",
       "title": "Theme"
-    }
+    },
+    "action": "Action",
+    "clear_filter": "Clear Filter",
+    "confirm_request_deletion": "Confirm deletion of the selected shared request?",
+    "copy": "Copy",
+    "created_on": "Created On",
+    "delete": "Delete",
+    "email": "Email",
+    "filter": "Filter",
+    "filter_by_email": "Filter by email",
+    "id": "ID",
+    "load_list_error": "Unable to load shared requests list",
+    "no_requests": "No shared requests found",
+    "open_request": "Open Request",
+    "properties": "Properties",
+    "request": "Request",
+    "show_more": "Show more",
+    "title": "Shared Requests",
+    "url": "URL"
   },
   "shortcut": {
     "general": {
@@ -887,13 +1141,24 @@
       "light": "Auf helles Design wechseln",
       "system": "Auf Systemdesign wechseln",
       "title": "Theme"
+    },
+    "tabs": {
+      "title": "Tabs",
+      "new_tab": "New Tab",
+      "close_tab": "Close Tab",
+      "reopen_tab": "Reopen Closed Tab",
+      "next_tab": "Next Tab",
+      "previous_tab": "Previous Tab",
+      "first_tab": "Switch to First Tab",
+      "last_tab": "Switch to Last Tab"
     }
   },
   "show": {
     "code": "Code anzeigen",
     "collection": "Sammlungspanel ausklappen",
     "more": "Mehr anzeigen",
-    "sidebar": "Seitenleiste anzeigen"
+    "sidebar": "Seitenleiste anzeigen",
+    "password": "Show Password"
   },
   "socketio": {
     "communication": "Kommunikation",
@@ -971,7 +1236,11 @@
       "close_others": "Andere Tabs schließen",
       "duplicate": "Tab duplizieren",
       "new_tab": "Neues Tab öffnen",
-      "title": "Tabs"
+      "title": "Tabs",
+      "next": "Switch to next tab",
+      "previous": "Switch to previous tab",
+      "switch_to_first": "Switch to first tab",
+      "switch_to_last": "Switch to last tab"
     },
     "workspace": {
       "delete": "Aktuelles Team löschen",
@@ -1035,7 +1304,114 @@
     "unsubscribed_success": "Topic '{topic}' wurde erfolgreich deabonniert.",
     "waiting_send_request": "Warten auf Anfrage senden",
     "loading_workspaces": "Arbeitsbereiche werden geladen",
-    "loading_collections_in_workspace": "Sammlungen im Arbeitsbereich werden geladen"
+    "loading_collections_in_workspace": "Sammlungen im Arbeitsbereich werden geladen",
+    "saved": "Saved",
+    "user_deactivated": "Your account is deactivated. Please contact admin to reactivate your account.",
+    "add_user_failure": "Failed to add user to the workspace!!",
+    "add_user_success": "User is now a member of the workspace!!",
+    "admin_failure": "Failed to make user an admin!!",
+    "admin_success": "User is now an admin!!",
+    "and": "and",
+    "clear_selection": "Clear Selection",
+    "configure_auth": "Please set up an auth provider from the admin settings or check out the documentation to configure auth providers.",
+    "confirm_admin_to_user": "Do you want to remove admin status from this user?",
+    "confirm_admins_to_users": "Do you want to remove admin status from selected users?",
+    "confirm_delete_infra_token": "Are you sure you want to delete the infra token {tokenLabel}?",
+    "confirm_delete_invite": "Do you want to revoke the selected invite?",
+    "confirm_delete_invites": "Do you want to revoke selected invites?",
+    "confirm_user_deletion": "Confirm user deletion?",
+    "confirm_users_deletion": "Do you want to delete selected users?",
+    "confirm_user_to_admin": "Do you want to make this user into an admin?",
+    "confirm_users_to_admin": "Do you want to make selected users into admins?",
+    "confirm_user_deactivation": "Confirm user deactivation?",
+    "confirm_logout": "Confirm Logout",
+    "created_on": "Created On",
+    "continue_email": "Continue with Email",
+    "continue_github": "Continue with Github",
+    "continue_google": "Continue with Google",
+    "continue_microsoft": "Continue with Microsoft",
+    "create_team_failure": "Failed to create workspace!!",
+    "create_team_success": "Workspace created successfully!!",
+    "data_sharing_failure": "Failed to update data sharing settings",
+    "delete_infra_token_failure": "Something went wrong while deleting the infra token",
+    "delete_invite_failure": "Failed to delete invite!!",
+    "delete_invites_failure": "Failed to delete selected invites!!",
+    "delete_invite_success": "Invite deleted successfully!!",
+    "delete_invites_success": "Selected invites deleted successfully!!",
+    "delete_request_failure": "Shared Request deletion failed!!",
+    "delete_request_success": "Shared Request deleted successfully!!",
+    "delete_team_failure": "Workspace deletion failed!!",
+    "delete_team_success": "Workspace deleted successfully!!",
+    "delete_some_users_failure": "Number of Users Not Deleted: {count}",
+    "delete_some_users_success": "Number of Users Deleted: {count}",
+    "delete_user_failed_only_one_admin": "Failed to delete user. There should be atleast one admin!!",
+    "delete_user_failure": "User deletion failed!!",
+    "delete_users_failure": "Failed to delete selected users!!",
+    "delete_user_success": "User deleted successfully!!",
+    "delete_users_success": "Selected users deleted successfully!!",
+    "email": "Email",
+    "email_failure": "Failed to send invitation",
+    "email_signin_failure": "Failed to login with Email",
+    "email_success": "Email invitation sent successfully",
+    "emails_cannot_be_same": "You cannot invite yourself, please choose a different email address!!",
+    "enter_team_email": "Please enter email of workspace owner!!",
+    "error": "Something went wrong",
+    "error_auth_providers": "Unable to load auth providers",
+    "generate_infra_token_failure": "Something went wrong while generating the infra token",
+    "github_signin_failure": "Failed to login with Github",
+    "google_signin_failure": "Failed to login with Google",
+    "infra_token_label_short": "Infra Token Label character length is too short!!",
+    "invalid_email": "Please enter a valid email address",
+    "link_copied_to_clipboard": "Link copied to clipboard",
+    "logged_out": "Logged out",
+    "login_as_admin": "and login with an admin account.",
+    "login_using_email": "Please ask the user to check their email or share the link below",
+    "login_using_link": "Please ask the user to login using the link below",
+    "logout": "Logout",
+    "magic_link_sign_in": "Click on the link to sign in.",
+    "magic_link_success": "We sent a magic link to",
+    "microsoft_signin_failure": "Failed to login with Microsoft",
+    "newsletter_failure": "Unable to update newsletter settings",
+    "non_admin_logged_in": "Logged in as non admin user.",
+    "non_admin_login": "You are logged in. But you're not an admin",
+    "owner_not_present": "Atleast one owner should be present in the team!!",
+    "privacy_policy": "Privacy Policy",
+    "reenter_email": "Re-enter email",
+    "remove_admin_failure": "Failed to remove admin status!!",
+    "remove_admin_failure_only_one_admin": "Failed to remove admin status. There should be at least one admin!!",
+    "remove_admin_success": "Admin status removed!!",
+    "remove_admin_from_users_failure": "Failed to remove admin status from selected users!!",
+    "remove_admin_from_users_success": "Admin status removed from selected users!!",
+    "remove_admin_to_delete_user": "Remove admin privilege to delete the user!!",
+    "remove_owner_to_delete_user": "Remove team ownership status to delete the user!!",
+    "remove_owner_failure_only_one_owner": "Failed to remove member. There should be atleast one owner in a team!!",
+    "remove_admin_for_deletion": "Remove admin status before attempting deletion!!",
+    "remove_owner_for_deletion": "One or more users are team owners. Update ownership before deletion!!",
+    "remove_invitee_failure": "Removal of invitee failed!!",
+    "remove_invitee_success": "Removal of invitee is successfull!!",
+    "remove_member_failure": "Member couldn't be removed!!",
+    "remove_member_success": "Member removed successfully!!",
+    "rename_team_failure": "Failed to rename workspace!!",
+    "rename_team_success": "Workspace renamed successfully!",
+    "rename_user_failure": "Failed to rename user!!",
+    "rename_user_success": "User renamed successfully!!",
+    "require_auth_provider": "You need to set atleast one authentication provider to log in.",
+    "role_update_failed": "Roles updation has failed!!",
+    "role_update_success": "Roles updated successfully!!",
+    "selected": "{count} selected",
+    "self_host_docs": "Self Host Documentation",
+    "send_magic_link": "Send magic link",
+    "setup_failure": "Setup has failed!!",
+    "setup_success": "Setup completed successfully!!",
+    "sign_in_agreement": "By signing in, you are agreeing to our",
+    "sign_in_options": "All sign in option",
+    "sign_out": "Sign out",
+    "something_went_wrong": "Something went wrong",
+    "team_name_too_short": "Workspace name should be atleast 6 characters long!!",
+    "user_already_invited": "Failed to send invite. User is already invited!!",
+    "user_not_found": "User not found in the infra!!",
+    "users_to_admin_success": "Selected users are elevated to admin status!!",
+    "users_to_admin_failure": "Failed to elevate selected users to admin status!!"
   },
   "support": {
     "changelog": "Lese mehr über die neuesten Versionen",
@@ -1074,7 +1450,11 @@
     "tests": "Tests",
     "types": "Typen",
     "variables": "Variablen",
-    "websocket": "WebSocket"
+    "websocket": "WebSocket",
+    "post_request_script": "Post-request Script",
+    "all_tests": "All Tests",
+    "passed": "Passed",
+    "failed": "Failed"
   },
   "team": {
     "already_member": "Du bist bereits ein Mitglied des Teams, bitte kontaktiere den Teameigentümer.",
@@ -1133,7 +1513,15 @@
     "we_sent_invite_link_description": "Bitte alle eingeladenen Personen, ihren Posteingang zu überprüfen und auf den Link zu klicken, um dem Team beizutreten.",
     "invite_sent_smtp_disabled_description": "Das Versenden von Einladungsemails ist für diese Instanz von Hoppscotch deaktiviert. Bitte verwende die Schaltfläche 'Link kopieren', um den Einladungslink manuell zu kopieren und zu teilen.",
     "copy_invite_link": "Einladungslink kopieren",
-    "search_title": "Team-Anfragen"
+    "search_title": "Team-Anfragen",
+    "activity_logs": "Activity Logs",
+    "delete_all_activity_logs": "Delete all activity logs",
+    "successfully_deleted_all_activity_logs": "Successfully deleted all activity logs",
+    "delete_activity_log": "Delete activity log",
+    "deleted_activity_log": "Deleted selected activity log",
+    "deleted_all_activity_logs": "Deleted all activity logs",
+    "user_not_found": "User not found in the instance.",
+    "invite_members": "Invite Members"
   },
   "team_environment": {
     "deleted": "Umgebung gelöscht",
@@ -1148,7 +1536,16 @@
     "report": "Testbericht",
     "results": "Testergebnisse",
     "script": "Skript",
-    "snippets": "Schnipsel"
+    "snippets": "Schnipsel",
+    "requests": "Requests",
+    "selection": "Selection",
+    "run": "Run",
+    "run_again": "Run again",
+    "stop": "Stop",
+    "new_run": "New Run",
+    "iterations": "Iterations",
+    "duration": "Duration",
+    "avg_resp": "Avg. Response Time"
   },
   "websocket": {
     "communication": "Kommunikation",
@@ -1202,7 +1599,23 @@
     "cli_command_generation_description_cloud": "Kopiere den folgenden Befehl und führe ihn im CLI aus. Bitte gib ein persönliches Zugriffstoken an.",
     "cli_command_generation_description_sh": "Kopiere den folgenden Befehl und führe ihn im CLI aus. Bitte gib ein persönliches Zugriffstoken an und überprüfe die generierte SH-Instanz-Server-URL.",
     "cli_command_generation_description_sh_with_server_url_placeholder": "Kopiere den folgenden Befehl und führe ihn im CLI aus. Bitte gib ein persönliches Zugriffstoken und die SH-Instanz-Server-URL an.",
-    "run_collection": "Sammlung ausführen"
+    "run_collection": "Sammlung ausführen",
+    "cli_comming_soon_for_personal_collection": "Collection Runner for personal collections in CLI is coming soon.",
+    "delay": "Delay",
+    "negative_delay": "Delay cannot be negative",
+    "running_collection": "Running collection",
+    "run_config": "Run Configuration",
+    "advanced_settings": "Advanced Settings",
+    "stop_on_error": "Stop run if an error occurs",
+    "persist_responses": "Persist responses",
+    "keep_variable_values": "Keep variable values",
+    "collection_not_found": "Collection not found. May be deleted or moved.",
+    "empty_collection": "Collection is empty. Add requests to run.",
+    "no_response_persist": "The collection runner is presently configured not to persist responses. This setting prevents showing the response data. To modify this behavior, initiate a new run configuration.",
+    "select_request": "Select a request to see response and test results",
+    "response_body_lost_rerun": "Response body is lost. Run the collection again to get the response body.",
+    "no_passed_tests": "No tests passed",
+    "no_failed_tests": "No tests failed"
   },
   "ai_experiments": {
     "generate_request_name": "Anfragenname mit KI generieren",
@@ -1216,6 +1629,321 @@
     "feedback_thank_you": "Vielen Dank für Ihr Feedback!",
     "feedback_cta_text_long": "Bewerten Sie die Generierung, hilft uns, uns zu verbessern",
     "feedback_cta_request_name": "Hat Ihnen der generierte Name gefallen?",
-    "modify_request_body_error": "Fehler beim Ändern des Anfragebodys"
+    "modify_request_body_error": "Fehler beim Ändern des Anfragebodys",
+    "generate_or_modify_prerequest_input_placeholder": "Enter a prompt to generate or modify the pre-request script",
+    "generate_or_modify_post_request_script_input_placeholder": "Enter a prompt to generate or modify the post-request script",
+    "modify_post_request_script_error": "Failed to modify post-request script",
+    "modify_prerequest_error": "Failed to modify pre-request script"
+  },
+  "instances": {
+    "switch": "Switch Hoppscotch Instance",
+    "enter_server_url": "Connect to a self-hosted instance",
+    "already_connected": "You are already connected to this instance",
+    "recent_connections": "Recent Connections",
+    "add_instance": "Add an instance",
+    "add_new": "Add a new instance",
+    "confirm_remove": "Confirm Removal",
+    "remove_warning": "Are you sure you want to remove this instance?",
+    "clear_cached_bundles": "Clear cached bundles"
+  },
+  "interceptor": {
+    "native": {
+      "name": "Native",
+      "settings_title": "Native"
+    },
+    "agent": {
+      "name": "Agent",
+      "settings_title": "Agent"
+    },
+    "proxy": {
+      "name": "Proxy",
+      "settings_title": "Proxy"
+    },
+    "browser": {
+      "name": "Browser",
+      "settings_title": "Browser"
+    },
+    "extension": {
+      "name": "Extension",
+      "settings_title": "Extension"
+    }
+  },
+  "configs": {
+    "auth_providers": {
+      "callback_url": "CALLBACK URL",
+      "client_id": "CLIENT ID",
+      "client_secret": "CLIENT SECRET",
+      "description": "Configure authentication providers for your server",
+      "provider_not_specified": "Please enable at least one authentication provider",
+      "scope": "SCOPE",
+      "tenant": "TENANT",
+      "title": "Authentication Providers",
+      "update_failure": "Failed to update authentication provider configurations!!"
+    },
+    "confirm_changes": "Hoppscotch server must restart to reflect the new changes. Confirm changes made to the server configurations?",
+    "input_empty": "Please fill all the fields before updating the configurations",
+    "data_sharing": {
+      "title": "Data Sharing",
+      "description": "Help improve Hoppscotch by sharing anonymous data",
+      "enable": "Enable Data Sharing",
+      "secondary_title": "Data Sharing Configurations",
+      "see_shared": "See what is shared",
+      "toggle_description": "Share anonymous data",
+      "update_failure": "Failed to update data sharing configurations!!"
+    },
+    "load_error": "Unable to load server configurations",
+    "mail_configs": {
+      "address_from": "MAILER FROM ADDRESS",
+      "custom_smtp_configs": "Use Custom SMTP Configurations",
+      "description": " Configure the smtp configurations",
+      "enable_email_auth": "Enable Email based authentication",
+      "enable_smtp": "Enable SMTP",
+      "host": "MAILER HOST",
+      "password": "MAILER PASSWORD",
+      "port": "MAILER PORT",
+      "secure": "MAILER SECURE",
+      "smtp_url": "MAILER SMTP URL",
+      "tls_reject_unauthorized": "TLS REJECT UNAUTHORIZED",
+      "title": "SMTP Configurations",
+      "toggle_failure": "Failed to toggle smtp!!",
+      "update_failure": "Failed to update smtp configurations!!",
+      "user": "MAILER USER"
+    },
+    "reset": {
+      "confirm_reset": "Hoppscotch server must restart to reflect the new changes. Confirm the reset of server configurations?",
+      "description": "Default configurations will be loaded as specified in the environment file",
+      "failure": "Failed to reset configurations!!",
+      "title": "Reset Configurations",
+      "info": "Reset server configurations"
+    },
+    "restart": {
+      "description": "{duration} seconds remaining before this page reloads automatically",
+      "initiate": "Initiating server restart...",
+      "title": "Server is restarting"
+    },
+    "save_changes": "Save Changes",
+    "title": "Configurations",
+    "update_failure": "Failed to update server configurations",
+    "restrict_access": "Restrict Access",
+    "site_protection": {
+      "control_access": "Control who can access Hoppscotch app",
+      "description": "Customize how visitors access your Hoppscotch app using site protection settings.",
+      "enable": "Enable site protection",
+      "note": "Users visiting the Hoppscotch app will see the login page, mandatory login is required to access the app. Admin approval is still required for authorization",
+      "update_failure": "Failed to update site protection configurations!!"
+    },
+    "domain_whitelisting": {
+      "add_domain": "Add New Domain",
+      "description": "Users with email ID registered in whitelisted domains does not require explicit approval from admin to access the Hoppscotch app",
+      "enable": "Enable domain whitelisting",
+      "enter_domain": "Enter domain",
+      "title": "Whitelisted Domains",
+      "toggle_failure": "Failed to toggle domain whitelisting",
+      "update_failure": "Failed to update domain whitelisting configurations!!"
+    },
+    "oidc_configs": {
+      "auth_url": "Auth URL",
+      "callback_url": "Callback URL",
+      "client_id": "Client ID",
+      "client_secret": "Client Secret",
+      "description": "Configure OIDC configurations",
+      "enable": "Enable OIDC based authentication",
+      "issuer": "Issuer",
+      "provider_name": "Provider Name",
+      "scope": "Scope",
+      "title": "OIDC Configurations",
+      "token_url": "Token URL",
+      "update_failure": "Failed to update OIDC configurations!!",
+      "user_info_url": "User Info URL"
+    },
+    "saml": {
+      "audience": "Audience",
+      "callback_url": "Callback URL",
+      "certificate": "Certificate",
+      "description": "Configure SAML configurations",
+      "enable": "Enable SAML based authentication",
+      "entry_point": "Entry Point",
+      "issuer": "Issuer",
+      "title": "SAML Configurations",
+      "update_failure": "Failed to update SAML SSO configurations!!",
+      "want_assertions_signed": "Sign Assertions",
+      "want_response_signed": "Sign Response"
+    }
+  },
+  "data_sharing": {
+    "description": "Share anonymous data usage to improve Hoppscotch",
+    "enable": "Enable Data Sharing",
+    "see_shared": "See what is shared",
+    "toggle_description": "Share data and make Hoppscotch better",
+    "title": "Make Hoppscotch Better",
+    "welcome": "Welcome to"
+  },
+  "infra_tokens": {
+    "copy_token_warning": "Make sure to copy your infra token now. You won't be able to see it again!",
+    "deletion_success": "The infra token {label} has been deleted",
+    "empty": "Infra tokens are empty",
+    "expired": "Expired",
+    "expiration_label": "Expiration",
+    "expires_on": "Expires on",
+    "generate_modal_title": "New Infra Token",
+    "generate_new_token": "Generate new token",
+    "generate_token": "Generate Token",
+    "invalid_label": "Please provide a label for the token",
+    "last_used_on": "Last used on",
+    "no_expiration": "No expiration",
+    "no_expiration_verbose": "This token will never expire!",
+    "section_description": "Manage your Hoppscotch users through APIs with Infra tokens",
+    "section_title": "Infra Tokens",
+    "tab_title": "Infra Tokens",
+    "token_expires_on": "This token will expire on",
+    "token_purpose": "Enter a label to identify this token"
+  },
+  "metrics": {
+    "dashboard": "Dashboard",
+    "no_metrics": "No metrics found",
+    "total_collections": "Total Collections",
+    "total_requests": "Total Requests",
+    "total_teams": "Total Workspaces",
+    "total_users": "Total Users"
+  },
+  "newsletter": {
+    "description": "Get updates about our latest news",
+    "subscribe": "Subscribe",
+    "title": "Stay in Touch",
+    "toggle_description": "Get updates about the latest at Hoppscotch",
+    "unsubscribe": "Unsubscribe"
+  },
+  "teams": {
+    "add_member": "Add Member",
+    "add_members": "Add Members",
+    "add_new": "Add New",
+    "admin": "Admin",
+    "admin_Email": "Admin Email",
+    "admin_id": "Admin ID",
+    "cancel": "Cancel",
+    "confirm_team_deletion": "Confirm deletion of the workspace?",
+    "copy": "Copy",
+    "create_team": "Create Workspace",
+    "date": "Date",
+    "delete_team": "Delete Workspace",
+    "details": "Details",
+    "edit": "Edit",
+    "editor": "EDITOR",
+    "editor_description": "Editors can add, edit, and delete requests and collections.",
+    "email": "Workspace owner email",
+    "email_address": "Email Address",
+    "email_title": "Email",
+    "empty_name": "Team name cannot be empty!!",
+    "error": "Something went wrong. Please try again later.",
+    "id": "Workspace ID",
+    "invited_email": "Invitee Email",
+    "invited_on": "Invited On",
+    "invites": "Invites",
+    "load_info_error": "Unable to load Workspace info",
+    "load_list_error": "Unable to Load Workspace List",
+    "members": "Number of members",
+    "no_invite": "No invites",
+    "no_invite_description": "Invite your team to start collaborating",
+    "owner": "OWNER",
+    "owner_description": " Owners can add, edit, and delete requests, collections and workspace members.",
+    "permissions": "Permissions",
+    "name": "Workspace Name",
+    "no_members": "No members in this workspace. Add members to this workspace to collaborate",
+    "no_pending_invites": "No pending invites",
+    "no_teams": "No workspaces found..",
+    "no_teams_description": "Create a workspace to collaborate with your team",
+    "pending_invites": "Pending invites",
+    "roles": "Roles",
+    "roles_description": "Roles are used to control access to the shared collections.",
+    "remove": "Remove",
+    "rename": "Rename",
+    "save": "Save",
+    "save_changes": "Save Changes",
+    "send_invite": "Send Invite",
+    "show_more": "Show more",
+    "team_details": "Workspace details",
+    "team_members": "Members",
+    "team_members_tab": "Workspace members",
+    "teams": "Workspace",
+    "uid": "UID",
+    "unnamed": "(Unnamed Workspace)",
+    "viewer": "VIEWER",
+    "viewer_description": "Viewers can only view and use requests",
+    "valid_name": "Please enter a valid workspace name",
+    "valid_owner_email": "Please enter a valid owner email"
+  },
+  "users": {
+    "add_user": "Add User",
+    "admin": "Admin",
+    "admin_id": "Admin ID",
+    "cancel": "Cancel",
+    "created_on": "Created On",
+    "copy_invite_link": "Copy Invite Link",
+    "copy_link": "Copy Link",
+    "date": "Date",
+    "delete": "Delete",
+    "delete_user": "Delete User",
+    "delete_users": "Delete Users",
+    "details": "Details",
+    "edit": "Edit",
+    "email": "Email",
+    "email_address": "Email Address",
+    "empty_name": "Name cannot be empty!!",
+    "id": "User ID",
+    "invalid_user": "Invalid User",
+    "invite_load_list_error": "Unable to Load Invited Users List",
+    "invite_user": "Invite User",
+    "invited_by": "Invited By",
+    "invited_on": "Invited On",
+    "invited_users": "Invited Users",
+    "invitee_email": "Invitee Email",
+    "last_active_on": "Last Active",
+    "load_info_error": "Unable to load user info",
+    "load_list_error": "Unable to Load Users List",
+    "make_admin": "Make Admin",
+    "name": "Name",
+    "new_user_added": "New User Added",
+    "no_invite": "No pending invites found",
+    "no_invite_description": "No pending invites! Start inviting your teammates to Hoppscotch",
+    "no_shared_requests": "No shared requests created by the user",
+    "no_users": "No users found",
+    "not_available": "Not Available",
+    "not_found": "User not found",
+    "pending_invites": "Pending Invites",
+    "remove_admin_privilege": "Remove Admin Privilege",
+    "remove_admin_status": "Remove Admin Status",
+    "rename": "Rename",
+    "revoke_invitation": "Revoke Invitation",
+    "searchbar_placeholder": "Search by name or email..",
+    "send_invite": "Send Invite",
+    "show_more": "Show more",
+    "uid": "UID",
+    "unnamed": "(Unnamed User)",
+    "user_not_found": "User not found in the infra!!",
+    "users": "Users",
+    "valid_email": "Please enter a valid email address",
+    "deactivate": "Deactivate",
+    "deactivate_user": "Deactivate User"
+  },
+  "organization": {
+    "login_to_continue_description": "You need to be logged in to join an organization instance.",
+    "create_an_organization": "Create an organization",
+    "deactivate_user_failure": "User deactivation failed!!",
+    "deactivate_user_success": "User deactivated successfully!!",
+    "delete_account_description": "This will delete all data associated with your Hoppscotch account, including this and any other organizations you are part of.",
+    "delete_account": "Delete Hoppscotch Account",
+    "user_deletion_failed_sole_admin": "The user is the sole admin of one or more organization instances. Please demote the user before attempting deletion.",
+    "user_deletion_failed_sole_team_owner": "The user is the sole team owner on one or more organization instances. Please transfer the ownership or delete the relevant workspaces before attempting deletion."
+  },
+  "billing": {
+    "confirm": {
+      "update_seat_count": "Are you sure you want to update the seat count to {newSeatCount}?",
+      "update_billing_cycle": "Are you sure you want to update the billing cycle to {newBillingCycle}?"
+    },
+    "cancel_subscription": "Cancel subscription"
+  },
+  "app_console": {
+    "entries": "Console entries",
+    "no_entries": "No entries"
   }
 }
